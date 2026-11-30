@@ -6,7 +6,7 @@ year: 2018
 authors_display: "Eugenio Bianchi, Anuradha Gupta, Hal M. Haggard, Bangalore S Sathyaprakash"
 authors: ["Eugenio Bianchi", "Anuradha Gupta", "Hal M. Haggard", "Bangalore S Sathyaprakash"]
 group_authors: ["Anuradha Gupta"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

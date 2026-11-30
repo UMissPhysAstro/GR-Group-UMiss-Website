@@ -13,7 +13,7 @@ pages: "063010"
 doi: "10.1103/physrevd.90.063010"
 arxiv: "1406.7587"
 openalex: "https://openalex.org/W1746881192"
-pdf: "http://link.aps.org/pdf/10.1103/PhysRevD.90.063010"
+pdf: "https://link.aps.org/pdf/10.1103/PhysRevD.90.063010"
 work_type: "article"
 ---
 

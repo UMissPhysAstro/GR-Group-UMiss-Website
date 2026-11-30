@@ -6,7 +6,7 @@ year: 2026
 authors_display: "Roman Berens, Peter Louis Galison, Trevor Gravely, Alexandru Lupsasca, Leo C. Stein"
 authors: ["Roman Berens", "Peter Louis Galison", "Trevor Gravely", "Alexandru Lupsasca", "Leo C. Stein"]
 group_authors: ["Leo C. Stein"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

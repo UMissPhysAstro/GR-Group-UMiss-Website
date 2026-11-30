@@ -6,7 +6,7 @@ year: 2026
 authors_display: "Guido Da Re, Keefe Mitman, Leo C. Stein, Nils Deppe, Himanshu Chaudhary, Dongze Sun, Michael Boyle, Kyle C. Nelli, Mark A. Scheel, Saul A. Teukolsky"
 authors: ["Guido Da Re", "Keefe Mitman", "Leo C. Stein", "Nils Deppe", "Himanshu Chaudhary", "Dongze Sun", "Michael Boyle", "Kyle C. Nelli", "Mark A. Scheel", "Saul A. Teukolsky"]
 group_authors: ["Leo C. Stein"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

@@ -6,7 +6,7 @@ year: 2026
 authors_display: "Francesco Bertucci"
 authors: ["Francesco Bertucci"]
 group_authors: ["Francesco Bertucci"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

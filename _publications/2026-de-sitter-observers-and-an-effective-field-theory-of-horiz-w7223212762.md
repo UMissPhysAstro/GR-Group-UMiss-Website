@@ -6,7 +6,7 @@ year: 2026
 authors_display: "James Bonifacio, Kurt Hinterbichler, Y. T. Albert Law, Varun Lochab"
 authors: ["James Bonifacio", "Kurt Hinterbichler", "Y. T. Albert Law", "Varun Lochab"]
 group_authors: ["James Bonifacio"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

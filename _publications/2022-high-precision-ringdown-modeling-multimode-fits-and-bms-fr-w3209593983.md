@@ -13,7 +13,7 @@ pages: "104015"
 doi: "10.1103/physrevd.105.104015"
 arxiv: "2110.15922"
 openalex: "https://openalex.org/W3209593983"
-pdf: "http://link.aps.org/pdf/10.1103/PhysRevD.105.104015"
+pdf: "https://link.aps.org/pdf/10.1103/PhysRevD.105.104015"
 work_type: "article"
 ---
 

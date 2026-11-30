@@ -3,10 +3,10 @@ generated: true
 title: "Impact of the Initial Lorentz Factor on Kinetic Instabilities, Magnetic-Field Evolution, and Particle Acceleration in Relativistic Jets"
 date: "2026-11-16"
 year: 2026
-authors_display: "Ram Chandra Pageni, Kenichi Nishikawa, Athina Meli, I. Duţan, Jacob There Frederiksen, C. Koehn, Nicholas R. MacDonald, Yosuke Mizuno"
-authors: ["Ram Chandra Pageni", "Kenichi Nishikawa", "Athina Meli", "I. Duţan", "Jacob There Frederiksen", "C. Koehn", "Nicholas R. MacDonald", "Yosuke Mizuno"]
+authors_display: "Ram Chandra Pageni, Kenichi Nishikawa, Athina Meli, I. Duţan, J. Frederiksen, C. Koehn, Nicholas R. MacDonald, Yosuke Mizuno"
+authors: ["Ram Chandra Pageni", "Kenichi Nishikawa", "Athina Meli", "I. Duţan", "J. Frederiksen", "C. Koehn", "Nicholas R. MacDonald", "Yosuke Mizuno"]
 group_authors: ["Nicholas R. MacDonald"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

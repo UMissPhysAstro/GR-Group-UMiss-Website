@@ -3,8 +3,8 @@ generated: true
 title: "Merger remnant and eccentricity dynamics surrogates for eccentric nonspinning black hole binaries"
 date: "2026-10-21"
 year: 2026
-authors_display: "Anonymous, Peter James Nee, Keefe Mitman, Tousif Islam, Scott E. Field, Vijay Varma, Michael Boyle, A. Ceja, and 17 collaborators"
-authors: ["Anonymous", "Peter James Nee", "Keefe Mitman", "Tousif Islam", "Scott E. Field", "Vijay Varma", "Michael Boyle", "A. Ceja", "Nils Deppe", "Noora Ghadiri", "Larry Kidder", "P. Kumar", "Marlo Morales", "Jordan Moxon", "Kyle C. Nelli", "Harald Pfeiffer", "A. Ramos-Buades", "K. Rink", "Hannes R. Rüter", "Mark Scheel", "Md Arif Shaikh", "Leo C. Stein", "Daniel Tellez", "William Throwe", "Nils L. Vu"]
+authors_display: "Anonymous, Peter James Nee, Keefe Mitman, Tousif Islam, Scott E. Field, Vijay Varma, Michael Boyle, Andrea Ceja, and 17 collaborators"
+authors: ["Anonymous", "Peter James Nee", "Keefe Mitman", "Tousif Islam", "Scott E. Field", "Vijay Varma", "Michael Boyle", "Andrea Ceja", "Nils Deppe", "Noora Ghadiri", "Larry Kidder", "P. Kumar", "Marlo Morales", "Jordan Moxon", "Kyle C. Nelli", "Harald Pfeiffer", "A. Ramos-Buades", "K. Rink", "Hannes R. Rüter", "Mark Scheel", "Md Arif Shaikh", "Leo C. Stein", "Daniel Tellez", "William Throwe", "Nils L. Vu"]
 group_authors: ["Leo C. Stein"]
 venue: "Physical review. D/Physical review. D."
 volume: "114"

@@ -6,7 +6,7 @@ year: 2012
 authors_display: "Alan P. Marscher, Svetlana G. Jorstad, I. Agudo, Nicholas R. MacDonald, Scott, T. L."
 authors: ["Alan P. Marscher", "Svetlana G. Jorstad", "I. Agudo", "Nicholas R. MacDonald", "Scott, T. L."]
 group_authors: ["Nicholas R. MacDonald"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: "219"
 issue: ""
 pages: ""

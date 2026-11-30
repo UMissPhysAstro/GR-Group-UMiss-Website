@@ -6,7 +6,7 @@ year: 2022
 authors_display: "Arnab Dhani, Ssohrab Borhanian, Anuradha Gupta, Bangalore S Sathyaprakash"
 authors: ["Arnab Dhani", "Ssohrab Borhanian", "Anuradha Gupta", "Bangalore S Sathyaprakash"]
 group_authors: ["Anuradha Gupta"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

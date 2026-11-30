@@ -13,7 +13,7 @@ pages: "033015"
 doi: "10.1103/physrevresearch.1.033015"
 arxiv: "1905.09300"
 openalex: "https://openalex.org/W2946042726"
-pdf: "http://link.aps.org/pdf/10.1103/PhysRevResearch.1.033015"
+pdf: "https://link.aps.org/pdf/10.1103/PhysRevResearch.1.033015"
 work_type: "article"
 ---
 

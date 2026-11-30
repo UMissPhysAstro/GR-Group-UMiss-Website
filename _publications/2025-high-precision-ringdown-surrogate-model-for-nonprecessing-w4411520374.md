@@ -3,8 +3,8 @@ generated: true
 title: "High-precision ringdown surrogate model for nonprecessing binary black holes"
 date: "2025-07-30"
 year: 2025
-authors_display: "Lorena Magaña Zertuche, Leo C. Stein, Keefe Mitman, Scott E. Field, Vijay Varma, Michael Boyle, Nils Deppe, Larry Kidder, and 6 collaborators"
-authors: ["Lorena Magaña Zertuche", "Leo C. Stein", "Keefe Mitman", "Scott E. Field", "Vijay Varma", "Michael Boyle", "Nils Deppe", "Larry Kidder", "Jordan Moxon", "Harald Pfeiffer", "Mark Scheel", "Kyle C. Nelli", "William Throwe", "Nils L. Vu"]
+authors_display: "L. Magaña Zertuche, Leo C. Stein, Keefe Mitman, Scott E. Field, Vijay Varma, Michael Boyle, Nils Deppe, Larry Kidder, and 6 collaborators"
+authors: ["L. Magaña Zertuche", "Leo C. Stein", "Keefe Mitman", "Scott E. Field", "Vijay Varma", "Michael Boyle", "Nils Deppe", "Larry Kidder", "Jordan Moxon", "Harald Pfeiffer", "Mark Scheel", "Kyle C. Nelli", "William Throwe", "Nils L. Vu"]
 group_authors: ["Leo C. Stein"]
 venue: "Physical review. D/Physical review. D."
 volume: "112"

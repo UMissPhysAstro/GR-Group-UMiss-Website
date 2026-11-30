@@ -3,8 +3,8 @@ generated: true
 title: "Matter couplings and equivalence principles for soft scalars"
 date: "2023-07-04"
 year: 2023
-authors_display: "James Bonifacio, Kurt Hinterbichler, Laura Engelbrecht, Austin Joyce, Rachel A. Rosen"
-authors: ["James Bonifacio", "Kurt Hinterbichler", "Laura Engelbrecht", "Austin Joyce", "Rachel A. Rosen"]
+authors_display: "James Bonifacio, Kurt Hinterbichler, Laura A. Johnson, Austin Joyce, Rachel A. Rosen"
+authors: ["James Bonifacio", "Kurt Hinterbichler", "Laura A. Johnson", "Austin Joyce", "Rachel A. Rosen"]
 group_authors: ["James Bonifacio"]
 venue: "OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)"
 volume: ""

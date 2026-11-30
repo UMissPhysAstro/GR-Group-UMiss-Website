@@ -13,7 +13,7 @@ pages: "044067"
 doi: "10.1103/2yxp-pcbw"
 arxiv: "2504.20543"
 openalex: "https://openalex.org/W4413855240"
-pdf: "http://link.aps.org/pdf/10.1103/2yxp-pcbw"
+pdf: "https://link.aps.org/pdf/10.1103/2yxp-pcbw"
 work_type: "article"
 ---
 

@@ -6,7 +6,7 @@ year: 2011
 authors_display: "Michael Betancourt, Leo C. Stein"
 authors: ["Michael Betancourt", "Leo C. Stein"]
 group_authors: ["Leo C. Stein"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

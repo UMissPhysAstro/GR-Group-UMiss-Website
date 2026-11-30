@@ -6,7 +6,7 @@ year: 2014
 authors_display: "Chad R. Galley, David Tsang, Leo C. Stein"
 authors: ["Chad R. Galley", "David Tsang", "Leo C. Stein"]
 group_authors: ["Leo C. Stein"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

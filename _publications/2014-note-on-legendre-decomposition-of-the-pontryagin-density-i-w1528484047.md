@@ -6,7 +6,7 @@ year: 2014
 authors_display: "Leo C. Stein"
 authors: ["Leo C. Stein"]
 group_authors: ["Leo C. Stein"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

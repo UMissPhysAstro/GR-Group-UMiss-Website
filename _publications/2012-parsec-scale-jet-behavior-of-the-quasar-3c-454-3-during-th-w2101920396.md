@@ -6,7 +6,7 @@ year: 2012
 authors_display: "Svetlana G. Jorstad, Alan P. Marscher, M. Joshi, Nicholas R. MacDonald, Scott, T. L., Karen E. Williamson, Paul S. Smith, V. M. Larionov, I. Agudo, Mark Gurwell"
 authors: ["Svetlana G. Jorstad", "Alan P. Marscher", "M. Joshi", "Nicholas R. MacDonald", "Scott, T. L.", "Karen E. Williamson", "Paul S. Smith", "V. M. Larionov", "I. Agudo", "Mark Gurwell"]
 group_authors: ["Nicholas R. MacDonald"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

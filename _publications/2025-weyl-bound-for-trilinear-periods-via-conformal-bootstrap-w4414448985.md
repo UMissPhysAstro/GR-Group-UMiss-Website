@@ -6,7 +6,7 @@ year: 2025
 authors_display: "Anshul Adve, James Bonifacio, Petr Kravchuk, Dalimil Mazáč, Sridip Pal, Alex Radcliffe, Gordon Rogelberg"
 authors: ["Anshul Adve", "James Bonifacio", "Petr Kravchuk", "Dalimil Mazáč", "Sridip Pal", "Alex Radcliffe", "Gordon Rogelberg"]
 group_authors: ["James Bonifacio"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

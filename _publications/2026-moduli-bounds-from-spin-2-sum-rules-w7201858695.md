@@ -6,7 +6,7 @@ year: 2026
 authors_display: "Francesco Bertucci, James Bonifacio, Kurt Hinterbichler"
 authors: ["Francesco Bertucci", "James Bonifacio", "Kurt Hinterbichler"]
 group_authors: ["Francesco Bertucci", "James Bonifacio"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""

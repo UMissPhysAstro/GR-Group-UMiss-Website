@@ -6,7 +6,7 @@ year: 2026
 authors_display: "A G Ravishankar, Vijay Varma, Scott E. Field, Keefe Mitman, Nils Deppe, Leo C. Stein, Michael Boyle, Mark Scheel"
 authors: ["A G Ravishankar", "Vijay Varma", "Scott E. Field", "Keefe Mitman", "Nils Deppe", "Leo C. Stein", "Michael Boyle", "Mark Scheel"]
 group_authors: ["Leo C. Stein"]
-venue: "arXiv (Cornell University)"
+venue: "arXiv"
 volume: ""
 issue: ""
 pages: ""
