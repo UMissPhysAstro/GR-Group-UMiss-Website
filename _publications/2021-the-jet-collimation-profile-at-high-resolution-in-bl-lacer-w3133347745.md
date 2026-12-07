@@ -3,8 +3,8 @@ generated: true
 title: "The jet collimation profile at high resolution in BL Lacertae"
 date: "2021-05-01"
 year: 2021
-authors_display: "C. Casadio, Nicholas R. MacDonald, B. Boccardi, Svetlana G. Jorstad, Alan P. Marscher, T. P. Krichbaum, J. A. Hodgson, J.-Y. Kim, and 9 collaborators"
-authors: ["C. Casadio", "Nicholas R. MacDonald", "B. Boccardi", "Svetlana G. Jorstad", "Alan P. Marscher", "T. P. Krichbaum", "J. A. Hodgson", "J.-Y. Kim", "Efthalia Traianou", "Z. R. Weaver", "M. Gómez Garrido", "J. González García", "Juha Kallunki", "M. Lindqvist", "Salvador Sánchez", "J. Yang", "J. Anton Zensus"]
+authors_display: "C. Casadio, Nicholas R. MacDonald, Bia Boccardi, Svetlana G. Jorstad, Alan P. Marscher, T. P. Krichbaum, J. A. Hodgson, J.-Y. Kim, and 9 collaborators"
+authors: ["C. Casadio", "Nicholas R. MacDonald", "Bia Boccardi", "Svetlana G. Jorstad", "Alan P. Marscher", "T. P. Krichbaum", "J. A. Hodgson", "J.-Y. Kim", "Efthalia Traianou", "Z. R. Weaver", "M. Gómez Garrido", "J. González García", "Juha Kallunki", "M. Lindqvist", "Salvador Sánchez", "J. Yang", "J. Anton Zensus"]
 group_authors: ["Nicholas R. MacDonald"]
 venue: "Astronomy and Astrophysics"
 volume: "649"

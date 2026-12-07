@@ -13,7 +13,7 @@ pages: ""
 doi: ""
 arxiv: ""
 openalex: "https://openalex.org/W2230692405"
-pdf: ""
+pdf: "https://library2.smu.ca/bitstream/01/22159/1/macdonald_nicholas_r_masters_2008.PDF"
 work_type: "article"
 ---
 
