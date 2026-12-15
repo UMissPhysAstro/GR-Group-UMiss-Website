@@ -13,7 +13,7 @@ pages: "102001"
 doi: "10.1103/physrevd.80.102001"
 arxiv: "0905.0020"
 openalex: "https://openalex.org/W1552270351"
-pdf: "https://link.aps.org/pdf/10.1103/PhysRevD.80.102001"
+pdf: "https://researchoutput.csu.edu.au/files/8739393/0905.0020.pdf"
 work_type: "article"
 ---
 

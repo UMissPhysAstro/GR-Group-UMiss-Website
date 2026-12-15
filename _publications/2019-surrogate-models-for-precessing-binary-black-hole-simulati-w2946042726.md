@@ -3,8 +3,8 @@ generated: true
 title: "Surrogate models for precessing binary black hole simulations with unequal masses"
 date: "2019-10-10"
 year: 2019
-authors_display: "Vijay Varma, Scott E. Field, Mark A. Scheel, Jonathan Blackman, Davide Gerosa, Leo C. Stein, Lawrence E. Kidder, Harald P. Pfeiffer"
-authors: ["Vijay Varma", "Scott E. Field", "Mark A. Scheel", "Jonathan Blackman", "Davide Gerosa", "Leo C. Stein", "Lawrence E. Kidder", "Harald P. Pfeiffer"]
+authors_display: "Vijay Varma, Scott E. Field, Mark A. Scheel, Jonathan Blackman, Davide Gerosa, Leo C. Stein, Lawrence E. Kidder, Harald Pfeiffer"
+authors: ["Vijay Varma", "Scott E. Field", "Mark A. Scheel", "Jonathan Blackman", "Davide Gerosa", "Leo C. Stein", "Lawrence E. Kidder", "Harald Pfeiffer"]
 group_authors: ["Leo C. Stein"]
 venue: "Physical Review Research"
 volume: "1"

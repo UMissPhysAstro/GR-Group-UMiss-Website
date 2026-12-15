@@ -13,7 +13,7 @@ pages: "80"
 doi: "10.3847/1538-4357/ac17ea"
 arxiv: "2105.11641"
 openalex: "https://openalex.org/W3164842634"
-pdf: "https://iopscience.iop.org/article/10.3847/1538-4357/ac17ea/pdf"
+pdf: "https://lirias.kuleuven.be/retrieve/d40e5ef7-e4dd-4ce6-8015-277a7f6edcfa"
 work_type: "article"
 ---
 

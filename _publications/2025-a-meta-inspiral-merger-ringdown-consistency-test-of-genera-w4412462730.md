@@ -9,7 +9,7 @@ group_authors: ["Anuradha Gupta"]
 venue: "Classical and Quantum Gravity"
 volume: ""
 issue: ""
-pages: ""
+pages: "165011"
 doi: "10.1088/1361-6382/adf02a"
 arxiv: "2405.05884"
 openalex: "https://openalex.org/W4412462730"

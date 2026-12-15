@@ -13,7 +13,7 @@ pages: "211102"
 doi: "10.1103/physrevlett.101.211102"
 arxiv: "0808.2050"
 openalex: "https://openalex.org/W2127102623"
-pdf: "https://link.aps.org/pdf/10.1103/PhysRevLett.101.211102"
+pdf: "https://api.research-repository.uwa.edu.au/ws/files/1508838/11675_PID11675.pdf"
 work_type: "article"
 ---
 

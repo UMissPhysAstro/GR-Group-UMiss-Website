@@ -3,8 +3,8 @@ generated: true
 title: "DISCRETENESS WITHOUT SYMMETRY BREAKING: A THEOREM"
 date: "2009-10-20"
 year: 2009
-authors_display: "L. Bombelli, JOE HENSON, Rafael D. Sorkin"
-authors: ["L. Bombelli", "JOE HENSON", "Rafael D. Sorkin"]
+authors_display: "L. Bombelli, Joe Henson, Rafael D. Sorkin"
+authors: ["L. Bombelli", "Joe Henson", "Rafael D. Sorkin"]
 group_authors: ["Luca Bombelli"]
 venue: "Modern Physics Letters A"
 volume: "24"

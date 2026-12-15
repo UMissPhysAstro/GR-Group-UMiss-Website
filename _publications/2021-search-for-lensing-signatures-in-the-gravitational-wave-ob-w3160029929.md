@@ -13,7 +13,7 @@ pages: "14"
 doi: "10.3847/1538-4357/ac23db"
 arxiv: "2105.06384"
 openalex: "https://openalex.org/W3160029929"
-pdf: "https://iopscience.iop.org/article/10.3847/1538-4357/ac23db/pdf"
+pdf: "https://cris.maastrichtuniversity.nl/ws/files/135930864/Steinlechner_2021_Search_for_Lensing_Signatures_in_the_Gravitational_Wave.pdf"
 work_type: "article"
 ---
 
